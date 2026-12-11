@@ -1,3 +1,15 @@
+# Wonderprint-Orca
+
+Wonderprint-Orca is WonderMaker's edition of [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer), with printer, process and filament profiles for the WonderMaker ZR, ZR Ultra and ZR Ultra S.
+
+- **Download:** Windows and macOS installers are on the [releases page](https://github.com/Wondermaker/Wonderprint-Orca/releases).
+- **Linux:** there is no Linux build yet.
+- **Based on:** OrcaSlicer 2.3.2 (Wonderprint-Orca 2.3.2).
+
+The rest of this README is OrcaSlicer's own.
+
+---
+
 <div align="center">
 
 <picture>
